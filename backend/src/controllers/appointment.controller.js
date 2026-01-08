@@ -1,3 +1,5 @@
+// appointment 
+
 const Appointment = require("../models/Appointment.model");
 
 exports.createAppointment = async (req, res) => {
